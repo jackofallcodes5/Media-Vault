@@ -1,0 +1,98 @@
+{
+  "project_info": {
+    "project_number": "1050002682486",
+    "project_id": "sample-5a5cd",
+    "storage_bucket": "sample-5a5cd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1050002682486:android:ad0af1d7e9134227b56557",
+        "android_client_info": {
+          "package_name": "com.android.application"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1050002682486-2bisbrgeudvuke101746bkue5giada1q.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.android.application",
+            "certificate_hash": "8c61c4b636607a9d104bf750bd74a5c54fff5eb2"
+          }
+        },
+        {
+          "client_id": "1050002682486-3thtu4o0cqisk8kr8skd22actdtaoog8.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDxCyHKeOkiHrEKRwIkmVYhgV8sh0i1cRA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1050002682486-3thtu4o0cqisk8kr8skd22actdtaoog8.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1050002682486-kalf0plov83c96i0oaehmlk0679hfv5b.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.mediaVault"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1050002682486:android:52e727e398daa4a8b56557",
+        "android_client_info": {
+          "package_name": "com.example.media_vault"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1050002682486-18nt1ce04j9inrr30f2vqcaoll8rgcg9.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.media_vault",
+            "certificate_hash": "8c61c4b636607a9d104bf750bd74a5c54fff5eb2"
+          }
+        },
+        {
+          "client_id": "1050002682486-3thtu4o0cqisk8kr8skd22actdtaoog8.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDxCyHKeOkiHrEKRwIkmVYhgV8sh0i1cRA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1050002682486-3thtu4o0cqisk8kr8skd22actdtaoog8.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1050002682486-kalf0plov83c96i0oaehmlk0679hfv5b.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.mediaVault"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
